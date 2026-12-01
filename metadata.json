@@ -1,0 +1,6 @@
+{
+  "name": "ZeroSpoil — AI-Powered Surplus Food Redistribution Platform",
+  "description": "Rescue Food. Restore Hope. Intelligent surplus food redistribution connecting verified donors, NGOs, and volunteer fleets with LP batch allocation, VRP route optimization, and FSSAI 2019 compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
